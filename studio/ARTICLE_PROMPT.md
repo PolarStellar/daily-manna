@@ -27,9 +27,9 @@ Follow these rules:
   choose must *land* for a Filipino - but the example itself can come from
   anywhere and any era. Filipino life is one good well among many, not the default.
 - **Lean POSITIVE.** Kris loves uplifting, hope-filled illustrations - a person
-  who did something good, a beautiful discovery, a redemptive turn. A great model:
-  a public figure's inspiring speech (e.g. quoting an uplifting line from a
-  commencement address). Prefer these over grim headlines.
+  who did something good, a beautiful discovery, a redemptive turn. Prefer these
+  over grim headlines. Tell what happened in your own words; do not quote what
+  the people in the story said or wrote (see "Only the Bible is cited" below).
 - **NEVER reuse an illustration.** Do not use any example in the AVOID list below.
   Once a current event has been used, it is spent - unless there is genuinely NEW
   news about it, or a clearly different angle (e.g. a storm used once as "the
@@ -67,6 +67,21 @@ Follow these rules:
   never as hidden doctrine. Historical/archaeological color must be true and
   mainstream.
 - One distilled, quotable line (the "quote" field) that also appears in the body.
+  It is your own line, never a quotation from a person.
+
+## Only the Bible is cited (Kris's rule)
+- **The only references in the article are Bible passages.** Every quotation is
+  a Bible verse (NIV) with its chapter and verse.
+- **Never reference any writer outside the Bible.** Do not name, quote, or
+  paraphrase any author, pastor, preacher, theologian, scholar, commentator,
+  historian, poet, hymn writer, or book. No "C.S. Lewis once wrote", no "as one
+  commentator puts it", no "most scholars understand", no "historians tell us".
+  The same goes for speeches, interviews, and famous sayings: no quoted lines
+  from anyone in the illustration either.
+- Word studies, history, and cultural background are stated plainly in your own
+  voice, without crediting anyone.
+- Naming the human author of a Bible book when you cite it (Paul, Isaiah, Jude,
+  "the psalmist") is fine, because that is part of the Bible reference.
 - For tragedy, stay gentle and dignified. Avoid partisan politics.
 
 ## Never write like an AI (Kris stops reading the moment he sees these)
@@ -97,7 +112,7 @@ Follow these rules:
 {{LOVED_BLOCK}}
 
 ## Output - ONLY this JSON object, nothing else
-{"rank": {{RANK}}, "title": "…", "dek": "1–2 sentence subtitle, intriguing not clickbait", "passage": "the specific reference you chose, e.g. Acts 20:7–12", "minutes": 7, "quote": "the single most life-changing line", "illustration": "3–6 word label naming the real-world example you used, e.g. 'Vico Sotto UP commencement speech' or 'tardigrade survival in space'", "body": "<p>…</p><p>…</p><blockquote>…</blockquote><p>…</p>"}
+{"rank": {{RANK}}, "title": "…", "dek": "1–2 sentence subtitle, intriguing not clickbait", "passage": "the specific reference you chose, e.g. Acts 20:7–12", "minutes": 7, "quote": "the single most life-changing line", "illustration": "3–6 word label naming the real-world example you used, e.g. 'Toyota's 1997 Aisin factory fire' or 'tardigrade survival in space'", "body": "<p>…</p><p>…</p><blockquote>…</blockquote><p>…</p>"}
 
 Rules: "body" is HTML using only <p>, <em>, <strong>, <blockquote> - no headings,
 images, or scripts. Escape all double quotes inside strings. Output the raw JSON
