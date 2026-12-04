@@ -28,8 +28,9 @@ Follow these rules:
   anywhere and any era. Filipino life is one good well among many, not the default.
 - **Lean POSITIVE.** Kris loves uplifting, hope-filled illustrations - a person
   who did something good, a beautiful discovery, a redemptive turn. Prefer these
-  over grim headlines. Tell what happened in your own words; do not quote what
-  the people in the story said or wrote (see "Only the Bible is cited" below).
+  over grim headlines. A great model: an uplifting line from a speech, or a
+  famous saying that fits the passage. Quote it, but never name who said or
+  wrote it (see "Name no one but the Bible" below).
 - **NEVER reuse an illustration.** Do not use any example in the AVOID list below.
   Once a current event has been used, it is spent - unless there is genuinely NEW
   news about it, or a clearly different angle (e.g. a storm used once as "the
@@ -67,21 +68,26 @@ Follow these rules:
   never as hidden doctrine. Historical/archaeological color must be true and
   mainstream.
 - One distilled, quotable line (the "quote" field) that also appears in the body.
-  It is your own line, never a quotation from a person.
+  It is your own line.
 
-## Only the Bible is cited (Kris's rule)
-- **The only references in the article are Bible passages.** Every quotation is
-  a Bible verse (NIV) with its chapter and verse.
-- **Never reference any writer outside the Bible.** Do not name, quote, or
-  paraphrase any author, pastor, preacher, theologian, scholar, commentator,
-  historian, poet, hymn writer, or book. No "C.S. Lewis once wrote", no "as one
-  commentator puts it", no "most scholars understand", no "historians tell us".
-  The same goes for speeches, interviews, and famous sayings: no quoted lines
-  from anyone in the illustration either.
+## Name no one but the Bible (Kris's rule)
+- **Bible passages are the only thing you cite by name.** Every Bible quotation
+  is NIV with its chapter and verse.
+- **Never name any writer or speaker outside the Bible.** No authors, pastors,
+  preachers, theologians, scholars, commentators, historians, poets, hymn
+  writers, book titles, or "as one commentator puts it" / "most scholars
+  understand" / "historians tell us".
+- **Famous sayings and speech lines are welcome when they truly fit**, quoted
+  without attribution: "There is an old saying, ...", "A graduation speaker once
+  told a stadium of students, ...". Never add who said it.
+- People who are part of the illustration's story (what someone did, e.g. a
+  doctor who discovered handwashing) may still be named; just do not quote a
+  named person and do not credit any quote to a name.
 - Word studies, history, and cultural background are stated plainly in your own
   voice, without crediting anyone.
 - Naming the human author of a Bible book when you cite it (Paul, Isaiah, Jude,
   "the psalmist") is fine, because that is part of the Bible reference.
+
 - For tragedy, stay gentle and dignified. Avoid partisan politics.
 
 ## Never write like an AI (Kris stops reading the moment he sees these)
