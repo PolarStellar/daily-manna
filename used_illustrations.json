@@ -1,22 +1,6 @@
 {
  "used": [
   {
-   "date": "2026-09-13",
-   "label": "John Newton's storm conversion"
-  },
-  {
-   "date": "2026-09-13",
-   "label": "the inner ear's vestibular system"
-  },
-  {
-   "date": "2026-09-13",
-   "label": "I-PASS hospital handoff protocol"
-  },
-  {
-   "date": "2026-09-13",
-   "label": "Captain Sully's Hudson River landing"
-  },
-  {
    "date": "2026-09-17",
    "label": "1922 Toronto insulin ward awakening"
   },
@@ -1599,6 +1583,22 @@
   {
    "date": "2026-12-24",
    "label": "Kiesselbach's plexus and nosebleeds"
+  },
+  {
+   "date": "2026-12-25",
+   "label": "John Woolman's quiet withdrawal from slavery"
+  },
+  {
+   "date": "2026-12-25",
+   "label": "Dreyfus restored at the École Militaire"
+  },
+  {
+   "date": "2026-12-25",
+   "label": "lodged rice stalks lifting themselves"
+  },
+  {
+   "date": "2026-12-25",
+   "label": "LEGO's return to the brick, 2004"
   }
  ]
 }
